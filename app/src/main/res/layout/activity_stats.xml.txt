@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Статистика"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/progressText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Цель сна: 14 ч | Набрано: 0 ч"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:background="#DDDDDD"
+            android:layout_marginBottom="8dp" />
+
+        <View
+            android:id="@+id/progressBar"
+            android:layout_width="100dp"
+            android:layout_height="4dp"
+            android:background="#1E90FF"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/sessionsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Здесь будут сессии..."
+            android:textSize="16sp"
+            android:lineSpacingExtra="8dp" />
+
+    </LinearLayout>
+</ScrollView>
